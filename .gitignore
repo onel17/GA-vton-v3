@@ -1,0 +1,17 @@
+*__pycache__*
+tensorboard/*
+result/
+data/train/*
+data/test/*
+log/*
+*.sh
+result/*
+.idea/
+.idea/*
+*.pyc
+*.zip
+vis_gmm/*
+Viz/*
+Viz_male/*
+viz_probe_male/*
+debug_out_male/*
